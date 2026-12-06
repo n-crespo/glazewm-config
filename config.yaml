@@ -333,13 +333,13 @@ keybindings:
     bindings: ["alt+shift+j"]
 
   # Resize focused window by a percentage or pixel amount.
-  - commands: ["resize --width -3%"]
+  - commands: ["resize --width -3%", "resize --height -3%", "position --centered"]
     bindings: ["alt+oem_minus"]
-  - commands: ["resize --width +3%"]
+  - commands: ["resize --width +3%", "resize --height +3%", "position --centered"]
     bindings: ["alt+oem_plus"]
-  - commands: ["resize --height -3%"]
+  - commands: ["resize --width -3%"]
     bindings: ["alt+shift+oem_minus"]
-  - commands: ["resize --height +3%"]
+  - commands: ["resize --width +3%"]
     bindings: ["alt+shift+oem_plus"]
 
   # Change tiling direction. This determines where new tiling windows will be inserted.
