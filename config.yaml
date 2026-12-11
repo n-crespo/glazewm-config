@@ -2,7 +2,7 @@ general:
   # Commands to run when the WM has started (e.g. to run a script or launch
   # another application). Here we are running a batch script to start yasb.
   startup_commands: # ["shell-exec yasb", "shell-exec thide hide"]
-    - "shell-exec C:/Users/nicol/worktrees/yasb/main/src/dist/yasb.exe"
+    - "shell-exec D:/worktrees/yasb/main/src/dist/yasb.exe"
     - "shell-exec thide hide"
 
   # Commands to run just before the WM is shutdown.
