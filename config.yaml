@@ -353,6 +353,9 @@ keybindings:
   - commands: ["set-floating --width 2200 --height 1600 --centered"]
     bindings: ["alt+shift+f"]
 
+  - commands: ["size --width 1700 --height 1400", "position --centered"]
+    bindings: ["alt+0"]
+
   # Center the focused floating window (keeps its current size).
   - commands: ["position --centered"]
     bindings: ["alt+shift+c"]
