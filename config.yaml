@@ -234,7 +234,8 @@ window_rules:
       - window_process: { equals: "voidImageViewer" }
       - window_process: { equals: "mpv" }
       - window_process: { regex: "explorer|Notepad|sublime_text" }
-      - window_process: { regex: "FPilot" }
+      - window_process: { equals: "FPilot" }
+      - window_process: { equals: "arke" }
       - window_process: { regex: "zapfast" }
       - window_title: { equals: "WhatsApp Web" }
       - window_title: { equals: "Google Photos" }
