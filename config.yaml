@@ -209,9 +209,10 @@ window_rules:
 
   - commands: ["set-floating --width 1700 --height 1400 --centered"]
     on: [manage]
+    run_once: true
     match:
       - window_title: { regex: "^(yazi|Yazi: .+)$" }
-      - window_title: { regex: "^(btop|btop4win++)$" }
+      - window_title: { regex: "^(btop|btop4win\\+\\+)$" }
       - window_title: { equals: "Task Manager - Helium" }
       - window_class: { equals: "MozillaWindowClass" } # bookmarks manager
         window_title: { equals: "Library" }
